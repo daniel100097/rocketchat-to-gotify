@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="Rocket.Chat to Gotify logo">
+
 # Rocket.Chat To Gotify
 
 Simple Bun watcher:
